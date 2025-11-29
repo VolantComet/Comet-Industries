@@ -1,0 +1,5 @@
+{
+  "name": "Comet Industries",
+  "description": "A simulated macOS Safari environment that builds websites in real-time using Gemini based on your address bar prompts.",
+  "requestFramePermissions": []
+}
